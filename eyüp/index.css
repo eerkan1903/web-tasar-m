@@ -1,0 +1,77 @@
+
+
+.background {
+    background-color: beige;
+    height: 500vh;
+    
+
+}
+.background h1{
+    text-align: center;
+    color: brown;
+}
+.header {
+    background-color: red;
+    
+
+}
+.alan{
+    display: flex;
+    
+}
+
+.orta-kutu {
+    background-color: orange;
+    color: white;
+    display: inline-block;
+    height: 500px;
+    width: 1000px;
+    vertical-align: top;
+
+}
+
+.menu {
+    display: inline-block;
+    background-color: green;
+    color: purple;
+    height: 500px;
+    width: 200px;
+    vertical-align: top;
+    
+    
+
+}
+.menu a {
+    text-decoration: none;
+    text-transform: none;
+    color: beige;
+    font-size: large;
+    font-style: italic;
+    transition: color 1s ease;
+
+}
+.menu a:hover{
+    color: red;
+    
+}
+.istanbul{
+    display: inline-block;
+    background-color: brown;
+    color: white;
+    height: auto;
+    width: 600px;
+    vertical-align: top;
+    
+    
+}
+.fotograf{
+    background-color: blue;
+    width: 500px;
+    height: auto;
+    vertical-align: top;
+    display: inline-block;
+
+}
+.fotograf img{
+   padding: 10px;
+}
